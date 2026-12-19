@@ -4,6 +4,17 @@ Aplikasi mobile berbasis **React Native (Expo)** untuk mengambil foto dan menemp
 
 ---
 
+## 🖼️ Tampilan Hasil Foto Aplikasi
+
+Berikut adalah contoh hasil foto berstempel yang diambil dan disimpan langsung ke galeri menggunakan aplikasi ini:
+
+| Hasil Foto 1 | Hasil Foto 2 | Hasil Foto 3 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/hasil-1.jpg" width="240" alt="Hasil Foto 1" /> | <img src="docs/screenshots/hasil-2.jpg" width="240" alt="Hasil Foto 2" /> | <img src="docs/screenshots/hasil-3.jpg" width="240" alt="Hasil Foto 3" /> |
+
+---
+
+
 ## 👤 Identitas Pembuat
 
 | Keterangan | Detail |
@@ -49,15 +60,6 @@ Aplikasi ini dirancang untuk kebutuhan dokumentasi lapangan maupun laporan foto 
 
 ---
 
-## 🖼️ Tampilan Hasil Foto Aplikasi
-
-Berikut adalah contoh hasil foto berstempel yang diambil dan disimpan langsung ke galeri menggunakan aplikasi ini:
-
-| Hasil Foto 1 | Hasil Foto 2 | Hasil Foto 3 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/hasil-1.jpg" width="240" alt="Hasil Foto 1" /> | <img src="docs/screenshots/hasil-2.jpg" width="240" alt="Hasil Foto 2" /> | <img src="docs/screenshots/hasil-3.jpg" width="240" alt="Hasil Foto 3" /> |
-
----
 
 ## 🛠️ Tech Stack
 
